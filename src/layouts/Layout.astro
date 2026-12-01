@@ -29,11 +29,9 @@ const SiteTitle = isHome ? 'h1' : 'p';
     <meta property="og:type" content="website" />
     <slot name="head" />
     <script is:inline>
-      // Runs before first paint so there's no light-mode flash on a dark-mode visit.
+      // Runs before first paint. Defaults to light unless the visitor has explicitly chosen dark.
       (function () {
-        var stored = localStorage.getItem('theme');
-        var dark = stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark');
       })();
     </script>
   </head>
