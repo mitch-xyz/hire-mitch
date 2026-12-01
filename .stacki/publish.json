@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "defaultTarget": "github",
+  "githubAccount": "mitch-xyz",
+  "hosting": {
+    "provider": "none"
+  },
+  "buildScript": "build",
+  "beforePublish": [],
+  "afterPublish": []
+}

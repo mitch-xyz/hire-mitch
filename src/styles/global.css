@@ -20,7 +20,7 @@
   /* Always a white page, even when the browser/OS is in dark mode */
   html {
     color-scheme: light;
-    background-color: #ffffff;
+    background-color: #D5CDC6;
     color: var(--color-ink);
   }
 }
