@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ThemeToggle from '../components/ThemeToggle.astro';
 
 interface Props {
   title: string;
@@ -27,6 +28,14 @@ const SiteTitle = isHome ? 'h1' : 'p';
     <meta property="og:title" content={title} />
     <meta property="og:type" content="website" />
     <slot name="head" />
+    <script is:inline>
+      // Runs before first paint so there's no light-mode flash on a dark-mode visit.
+      (function () {
+        var stored = localStorage.getItem('theme');
+        var dark = stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+      })();
+    </script>
   </head>
   <body class:list={[!bare && 'font-sora']}>
     {
@@ -35,7 +44,7 @@ const SiteTitle = isHome ? 'h1' : 'p';
       ) : (
         <>
           <header class="flex flex-col items-center w-full pt-16 max-lg:pt-8">
-            <div class="page-container">
+            <div class="page-container relative">
               <nav class="flex flex-row justify-between items-start gap-4 w-full max-lg:flex-col max-lg:gap-6">
                 <a
                   class="flex flex-col gap-4 max-lg:gap-2"
@@ -47,11 +56,14 @@ const SiteTitle = isHome ? 'h1' : 'p';
                     Graphic Designer &amp; Web Designer
                   </p>
                 </a>
-                <div class="flex flex-col mt-2">
-                  <a class="flex flex-row items-center justify-center py-2 text-ink text-xl font-bold" href="/#contact">
+                <div class="flex flex-col mt-2 nav-contact-wrap">
+                  <a class="flex flex-row items-center justify-center py-2 text-ink text-xl font-bold is--contact" href="/#contact">
                     CONTACT ME
                   </a>
                 </div>
+                <div class="absolute right-0 mt-2">
+                <ThemeToggle />
+              </div>
               </nav>
             </div>
           </header>
@@ -79,4 +91,19 @@ const SiteTitle = isHome ? 'h1' : 'p';
   </body>
 </html>
 <style is:global>
+.flex {
+	position: relative;
+}
+.absolute {
+	left: auto;
+}
+.nav-contact-wrap {
+	margin-right: 2.5rem;
+	line-height: 1;
+}
+@media (width < 64rem) {
+	.flex {
+		margin-right: 2.5;
+	}
+}
 </style>

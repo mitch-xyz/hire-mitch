@@ -4,7 +4,7 @@ import gradientDither from '../assets/gradient-dither.webp';
 
 const fieldLabel = 'block font-medium text-ink-label tracking-tight leading-6 text-lg';
 const fieldBase =
-  'w-full px-4 leading-6 text-ink text-lg bg-white border border-solid border-ink placeholder:text-ink-placeholder focus:outline-none focus:border-ink-border-hover/20 disabled:opacity-50 cursor-text';
+  'w-full px-4 leading-6 text-ink text-lg bg-paper border border-solid border-ink placeholder:text-ink-placeholder focus:outline-none focus:border-ink-border-hover/20 disabled:opacity-50 cursor-text';
 ---
 
 <div class="relative isolate flex flex-col pt-[110px] px-[5%] max-md:pt-[68px] max-md:px-6">
@@ -47,7 +47,7 @@ const fieldBase =
       <textarea class:list={[fieldBase, 'py-5']} name="message" rows="4" required placeholder="Message"></textarea>
     </label>
 
-    <button class="flex flex-col items-center justify-center px-4 py-7 h-[38px] rounded-xl bg-ink text-white text-xl cursor-pointer" type="submit">
+    <button class="flex flex-col items-center justify-center px-4 py-7 h-[38px] rounded-xl bg-ink text-paper text-xl cursor-pointer" type="submit">
       Submit
     </button>
   </form>

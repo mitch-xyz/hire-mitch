@@ -4,8 +4,10 @@
 @theme {
   --font-sora: "Sora Variable", "Sora", sans-serif;
 
-  /* Brand color: near-black text and UI elements across the site */
+  /* Brand color: near-black text and UI elements. Flips to white under .dark (see below). */
   --color-ink: #000000;
+  /* Page background and card/section surfaces. Flips to near-black under .dark. */
+  --color-paper: #ffffff;
   /* Contact form field tones */
   --color-ink-label: #404040;
   --color-ink-placeholder: #a8a8a8;
@@ -17,15 +19,27 @@
 }
 
 @layer base {
-  /* Always a white page, even when the browser/OS is in dark mode */
   html {
     color-scheme: light;
-    background-color: #D5CDC6;
+    background-color: var(--color-paper);
     color: var(--color-ink);
+  }
+
+  /* Dark mode is a manual toggle (see ThemeToggle.astro), not just prefers-color-scheme. */
+  html.dark {
+    color-scheme: dark;
+    --color-ink: #ffffff;
+    --color-paper: #0a0a0a;
+    --color-ink-label: #bfbfbf;
+    --color-ink-placeholder: #575757;
+    --color-ink-border-hover: #8c8c8c;
   }
 }
 
 /* Shared page-width wrapper used by the header, footer, and every page's main section. */
 @utility page-container {
   @apply flex flex-col w-full px-8 max-w-7xl max-md:px-4;
+}
+.dark-mode-icon{
+  transform: translate3d(0rem, 0rem, 0rem);
 }
