@@ -14,7 +14,7 @@ const fieldBase =
     aria-hidden="true"
     widths={[640, 1280, gradientDither.width].filter((w) => w <= gradientDither.width)}
     sizes="(max-width: 1280px) 100vw, 1216px"
-    class="absolute inset-x-0 top-0 -z-10 w-full h-auto"
+    class="gradient-dither absolute inset-x-0 top-0 -z-10 w-full h-auto"
   />
 
   <div class="flex flex-col mb-6">
@@ -52,3 +52,13 @@ const fieldBase =
     </button>
   </form>
 </div>
+
+<style>
+  /* The dither graphic is pure black/white, so a straight invert mirrors it correctly for dark mode.
+     Screen blending drops out the (now black) solid base so only the speckles show over the page background. */
+  html.dark .gradient-dither {
+    filter: invert(1);
+    background-image: linear-gradient(180deg, #0a0a0a00 0%, #ffffff);
+    display: none;
+  }
+</style>
