@@ -8,15 +8,13 @@ cover:
 cta: detail
 gallery:
   - type: image
+    src: ../../assets/projects/convergence-whiskey-1-1.webp
+  - type: image
     src: ../../assets/projects/convergence-whiskey-2.webp
   - type: image
     src: ../../assets/projects/wbwc-of-label-v1.webp
   - type: image
     src: ../../assets/projects/wbwc-studiosesh-april2026-058-edit2.webp
-  - type: image
-    src: ../../assets/projects/jamesgang-necklabel-1.webp
-  - type: image
-    src: ../../assets/projects/convergence-whiskey-1-1.webp
   - type: image
     src: ../../assets/projects/waitforme-web-3.webp
   - type: image

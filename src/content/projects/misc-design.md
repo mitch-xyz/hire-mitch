@@ -1,5 +1,5 @@
 ---
-title: Misc. Design
+title: Miscellaneous Design
 tagline: Promotional art and miscellaneous design
 order: 7
 cover:
