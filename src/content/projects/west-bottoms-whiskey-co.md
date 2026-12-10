@@ -1,6 +1,6 @@
 ---
 title: West Bottoms Whiskey Co.
-tagline: Bottle Label Designs
+tagline: "Quality, award-winning whiskey labels"
 order: 1
 cover:
   type: image

@@ -23,18 +23,18 @@ const link =
   <Media media={cover} alt={`${title} design`} class="w-full object-cover aspect-video" eager={eager} />
 
   <div class="flex flex-row justify-between items-start gap-4 w-full max-md:flex-col">
-    <div class="flex flex-col gap-4">
-      <h2 class="font-bold tracking-[-0.02em] leading-[1.1] text-ink text-5xl max-lg:text-4xl">
+    <div class="flex flex-col gap-4 home-project-details-wrap">
+      <p class="font-bold tracking-[-0.02em] text-ink text-5xl max-lg:text-4xl home-project-heading">{tagline}</p>
+      <h2 class="text-ink/60 text-2xl max-lg:text-xl">
         {title}
       </h2>
-      <p class="text-ink/60 text-2xl max-lg:text-xl">{tagline}</p>
     </div>
 
     {
       link && (
         <div class="flex flex-row gap-4 mt-2 max-lg:mt-0">
           <a
-            class="flex flex-row items-center justify-center gap-2 py-2 text-ink text-xl font-semibold text-left"
+            class="flex flex-row items-center justify-center gap-2 py-2 text-ink text-xl font-semibold text-left home-project-button"
             href={link.href}
             {...(link.external && { target: '_blank', rel: 'noopener noreferrer' })}
           >
@@ -46,3 +46,19 @@ const link =
     }
   </div>
 </article>
+<style is:global>
+  @media (width < 64rem) {
+    .font-bold {
+      line-height: 1.5;
+    }
+  }
+  .home-project-heading {
+    line-height: 1.25;
+  }
+  .home-project-button {
+    white-space: nowrap;
+  }
+  .home-project-details-wrap {
+    max-width: 39rem;
+  }
+</style>

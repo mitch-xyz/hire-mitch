@@ -1,6 +1,6 @@
 ---
 title: Ottos Environmental Improvements
-tagline: Branding and website design + development
+tagline: "Bold, beautiful brand for environmental remediation group"
 order: 2
 cover:
   type: video

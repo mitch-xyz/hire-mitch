@@ -1,6 +1,6 @@
 ---
 title: Miscellaneous Design
-tagline: Promotional art and miscellaneous design
+tagline: Miscellaneous design and promotional artwork
 order: 7
 cover:
   type: image

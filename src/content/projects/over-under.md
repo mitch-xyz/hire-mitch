@@ -1,6 +1,6 @@
 ---
 title: Over Under
-tagline: Sports bar branding and design
+tagline: "Retro brand package for sports bar"
 order: 6
 cover:
   type: image

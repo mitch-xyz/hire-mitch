@@ -1,6 +1,6 @@
 ---
 title: Nurture UK
-tagline: Mental health resource website design
+tagline: "Qualifying web design for Scottish charity org"
 order: 5
 cover:
   type: image

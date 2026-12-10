@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "lumos-fluid-builder",
+      "version": "1.1.0",
+      "sha256": "40a43f414b397a2c7b496a3cf7154730d2d2dc3f2f74137cae181180808f0169",
+      "installedAt": "2026-12-10T05:10:07.343Z",
+      "source": {
+        "kind": "marketplace",
+        "id": "lumos-fluid-builder",
+        "version": "1.1.0"
+      },
+      "autoUpdate": false
+    }
+  ]
+}

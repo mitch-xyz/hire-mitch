@@ -1,6 +1,6 @@
 ---
 title: SOCAS Web Kit
-tagline: Website design and prototype
+tagline: "Web design for a worthy institution"
 order: 4
 cover:
   type: image
